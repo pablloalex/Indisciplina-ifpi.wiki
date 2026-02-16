@@ -8,6 +8,7 @@ A estrutura utiliza **herança (generalização)** para especializar o tipo `Pes
 ---
 
 # 2. Diagrama de Classes
+![WhatsApp Image 2026-02-15 at 23 02 10](https://github.com/user-attachments/assets/d6aa6292-d09c-4d09-9baa-b8541312d631)
 
 ---
 
@@ -119,15 +120,4 @@ A estrutura utiliza **herança (generalização)** para especializar o tipo `Pes
 
 ---
 
-# 5. Regras de Negócio
 
-1. Toda infração deve estar vinculada a um aluno.
-2. Uma infração pode gerar uma penalidade.
-3. Toda penalidade deve possuir uma assinatura para validação.
-4. Um aluno deve estar vinculado a exatamente um curso.
-5. O email de Pessoa deve ser único no sistema.
-6. O siape do Servidor deve ser único.
-7. A matrícula do Aluno deve ser única.
-
----
-```
